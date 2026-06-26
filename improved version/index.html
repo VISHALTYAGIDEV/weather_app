@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex justify-center items-center min-h-screen">
+  <div class="bg-gray-800 p-6 rounded-lg shadow-lg w-80 text-center">
+    <h1 class="text-2xl font-bold mb-4">🌤 Weather App</h1>
+    <div class="flex mb-4 gap-2">
+      <input type="text" id="city-input" placeholder="Enter city name" class="flex-1 p-2 rounded bg-gray-700 outline-none focus:ring-2 focus:ring-blue-500"/>
+      <button id="get-weather-btn" class="bg-blue-600 px-3 rounded hover:bg-blue-700">Get</button>
+    </div>
+    <div id="weather-info" class="hidden">
+      <h2 id="city-name" class="text-xl font-semibold mb-2"></h2>
+      <p id="temperature" class="text-3xl font-bold"></p>
+      <p id="description" class="capitalize"></p>
+    </div>
+    <p id="error-message" class="hidden text-red-500 mt-3">City not found. Please try again.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
